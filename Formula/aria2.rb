@@ -76,7 +76,7 @@ class Aria2 < Formula
   end
 
   service do
-    run [opt_bin/"aria2c", "--daemon=true", "--conf-path=#{etc}/aria2/aria2.conf"]
+    run [opt_bin/"aria2c", "--daemon=false", "--conf-path=#{etc}/aria2/aria2.conf"]
     keep_alive true
     working_dir var/"aria2"
     log_path var/"log/aria2/aria2.log"
