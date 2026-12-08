@@ -1,6 +1,6 @@
 cask "gptk-patcher-tool" do
-  version "1.3.0"
-  sha256 "071cb5b0f5eb998832fd31ae4edb4dcecc282640b312a779e01c20e297ccba83"
+  version "1.4.0"
+  sha256 "f7dc7cb83e1365e4553bf00ac1b887933d421f6bb655d27a5264e6a0d93aaa10"
 
   url "https://github.com/macprotips/GPTK-Patcher-Tool/releases/download/v#{version}/GPTK-Patcher-Tool-#{version}.zip"
   name "GPTK Patcher Tool"
